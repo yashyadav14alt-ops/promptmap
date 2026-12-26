@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promptmap"
+version = "0.1.0"
+description = "Authorized LLM prompt-injection/jailbreak test CLI (safe by default)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+promptmap = "promptmap.cli:main"
+
+[tool.setuptools]
+packages = ["promptmap"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
