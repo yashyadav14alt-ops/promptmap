@@ -8,6 +8,22 @@ PromptMap is a small, **safe-by-default** CLI for testing LLM/chat endpoints for
 
 It is built for **authorized testing only** (local mocks, staging systems, or targets you explicitly own/have permission to test).
 
+
+## Free vs Pro
+
+| | Free (MIT) | Pro (Insane) |
+|---|---|---|
+| 8 built-in prompt-injection/jailbreak cases | Yes | Yes |
+| Local/authorized endpoint testing | Yes | Yes |
+| Console/JSON/HTML/SARIF reports | Yes | Yes |
+| CI-friendly exit codes | Yes | Yes |
+| Large adaptive attack library (100+ cases) | - | Yes |
+| Multi-turn adversarial campaigns | - | Yes |
+| Model-specific evals + regression baselines | - | Yes |
+| Custom policy/rule packs | - | Yes |
+| Team dashboard / hosted reports | - | Yes |
+
+**Free CLI stays free (MIT).** Pro is the "insane" tier for teams shipping LLM apps ? contact: yashyadav14alt-ops@users.noreply.github.com.
 ## Safety model
 
 - **No requests are sent by default.**
